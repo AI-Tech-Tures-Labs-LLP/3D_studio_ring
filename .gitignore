@@ -1,0 +1,10 @@
+node_modules
+dist
+.netlify
+.DS_Store
+*.local
+
+# local environment / secrets — never commit these
+.env
+.env.*
+!.env.example
